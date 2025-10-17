@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="portaltracker"
+version="1.0.0"
+displayName="Portal Tracker"
+logoFile="assets/portaltracker/icon.png" # 👈 this line tells Forge to use your icon
+credits="Made by Chowmeista"
+authors="Chowmeista"
+description='''A simple Forge mod that lets you save and recall your portal coordinates.'''
+
+[[dependencies.portaltracker]]
+modId="forge"
+mandatory=true
+versionRange="[47.2.0,)"
+ordering="NONE"
+side="BOTH"
